@@ -1,16 +1,60 @@
-# React + Vite
+src/
+components/
+Button.jsx
+Card.jsx
+Navbar.jsx
+Footer.jsx
+TaskManager.jsx
+context/
+ThemeContext.jsx
+hooks/
+useLocalStorage.js
+layouts/
+MainLayout.jsx
+pages/
+Home.jsx
+Tasks.jsx
+ApiData.jsx
+App.jsx
+main.jsx
+index.html
+tailwind.config.js
+postcss.config.js
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+text
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Installation and Setup
 
-## React Compiler
+1. Clone this repository:
+   ```bash
+   git clone <repository-url>
+   cd <project-folder>
+Install dependencies:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+bash
+npm install
+Run the application locally:
 
-## Expanding the ESLint configuration
+bash
+npm run dev
+Build for production:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+bash
+npm run build
+Preview the production build locally:
+
+bash
+npm install -g serve
+serve -s dist
+API Used
+JSONPlaceholder – a public test API for generating placeholder data
+Base URL: https://jsonplaceholder.typicode.com/posts
+Fetches 10 posts per page with pagination, search, loading, and error handling.
+Tailwind Configuration
+Dark mode is enabled using the class strategy in tailwind.config.js:
+
+js
+darkMode: "class",
+Themes are toggled globally through the ThemeContext component.
